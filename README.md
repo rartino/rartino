@@ -1,4 +1,8 @@
-## Hi there 👋
+## Rickard Armiento
+
+Incoherent ramblings at: https://github.com/rartino/rartino/discussions
+University website: https://liu.se/en/employee/ricar47
+Personal website: https://rickard.armiento.se/
 
 <!--
 **rartino/rartino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
